@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Examination Services Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h2>Examination Services Portal</h2>
+    <p>Government of India</p>
+</div>
+
+<div class="login-box">
+    <h3>Candidate Login</h3>
+
+    <input type="text" id="appno" placeholder="Application Number">
+    <input type="password" id="dob" placeholder="Password / DOB">
+
+    <button onclick="login()">Submit</button>
+    <p id="error"></p>
+</div>
+
+<script>
+function login() {
+    var app = document.getElementById("appno").value;
+    var pass = document.getElementById("dob").value;
+
+    if(app === "2603123456" && pass === "2603") {
+        window.location.href = "result.html";
+    } else {
+        document.getElementById("error").innerText = "Invalid Credentials";
+    }
+}
+</script>
+
+</body>
+</html>

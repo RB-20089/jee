@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Score Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h2>Examination Result</h2>
+</div>
+
+<div class="result-box">
+    <h3>Score Card</h3>
+
+    <p><strong>Name:</strong> R B</p>
+    <p><strong>Application No:</strong> 2603123456</p>
+    <p><strong>Total Score:</strong> 98.6 Percentile</p>
+
+    <img src="qr.png" width="120">
+
+</div>
+
+</body>
+</html>
